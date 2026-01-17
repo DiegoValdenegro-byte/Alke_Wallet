@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alke Wallet - Crear Cuenta</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-light d-flex justify-content-center align-items-center vh-100">
+    <main class="card p-4 shadow border-0" style="width: 100%; max-width: 400px">
+      <header class="text-center mb-4">
+        <h1 class="h2 fw-bold text-primary">Únete a Alke Wallet</h1>
+        <p class="text-muted small">Crea tu cuenta de banca digital en segundos</p>
+      </header>
+
+      <section>
+        <form id="registroForm">
+          <div class="mb-3">
+            <label for="regNombre" class="form-label fw-semibold">Nombre Completo</label>
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              id="regNombre"
+              name="nombre"
+              required
+              placeholder="Ej: Juan Pérez"
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="regEmail" class="form-label fw-semibold">Correo electrónico</label>
+            <input
+              type="email"
+              class="form-control form-control-lg"
+              id="regEmail"
+              name="email"
+              required
+              placeholder="correo@ejemplo.com"
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="regPassword" class="form-label fw-semibold">Contraseña</label>
+            <input
+              type="password"
+              class="form-control form-control-lg"
+              id="regPassword"
+              name="password"
+              required
+              minlength="6"
+              placeholder="Mínimo 6 caracteres"
+            />
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100 py-3 fw-bold shadow-sm mt-2">
+            Crear mi cuenta
+          </button>
+        </form>
+      </section>
+
+      <footer class="mt-4 text-center border-top pt-3">
+        <p class="small text-muted">
+          ¿Ya eres cliente?
+          <a href="login.html" class="text-decoration-none fw-bold">Inicia Sesión</a>
+        </p>
+      </footer>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

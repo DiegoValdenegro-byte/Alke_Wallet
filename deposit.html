@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alke Wallet - Depositar</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4 shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="menu.html">Alke Wallet</a>
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="menu.html">Inicio</a>
+          <a class="nav-link active" href="deposit.html">Depositar</a>
+          <a class="nav-link" href="sendmoney.html">Transferir</a>
+          <a class="nav-link" href="transactions.html">Movimientos</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container">
+      <div class="row g-4">
+        <section class="col-md-7">
+          <div class="card shadow-sm p-4 h-100 border-0">
+            <header class="mb-4">
+              <h2 class="h4 fw-bold">Cargar a tu Saldo</h2>
+              <p class="text-muted small">Aumenta los fondos de tu cuenta de forma inmediata</p>
+            </header>
+
+            <form id="formDeposito">
+              <div class="mb-3">
+                <label for="monto" class="form-label fw-semibold">Monto a depositar</label>
+                <div class="input-group">
+                  <span class="input-group-text">$</span>
+                  <input
+                    type="number"
+                    id="monto"
+                    class="form-control form-control-lg"
+                    placeholder="0000"
+                    required
+                    min="1"
+                    step="1"
+                  />
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label for="metodo" class="form-label fw-semibold">Método de pago</label>
+                <select class="form-select" id="metodo" required>
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option value="debito">Cuenta Vista</option>
+                  <option value="transferencia">Cuenta Corriente</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-success w-100 py-3 fw-bold shadow-sm">
+                Confirmar Depósito
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <aside class="col-md-5">
+          <div class="card shadow-sm p-4 h-100 border-0">
+            <header class="mb-3 border-bottom pb-2">
+              <h3 class="h5 mb-0 fw-bold text-primary">Movimientos Recientes</h3>
+            </header>
+
+            <div class="list-group list-group-flush" id="listaTransacciones"></div>
+            <!-- necesario que este vacio para el js -->
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="text-center py-4 mt-5 text-muted border-top">
+      <small>Alke Wallet &copy; 2026 - Transacciones Seguras</small>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

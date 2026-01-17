@@ -1,0 +1,131 @@
+/* --- VARIABLES GLOBALES --- */
+:root {
+  --primary-color: #003399; /* Azul Corporativo(supongo) */
+  --accent-orange: #ec7000; /* robado de itau/santander*/
+  --success-green: #28a745;
+  --danger-red: #e30613;
+  --light-bg: #f8f9fa;
+  --white: #ffffff;
+  --dark-text: #212529;
+}
+
+/* --- ESTILOS BASE --- */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark-text);
+  overflow-x: hidden;
+}
+
+/* --- COMPONENTES DE NAVEGACIÓN --- */
+.navbar {
+  background-color: var(--primary-color) !important;
+  border-bottom: 3px solid var(--accent-orange);
+}
+
+.nav-link.active {
+  font-weight: bold;
+  border-bottom: 2px solid var(--white);
+}
+
+/* --- TARJETAS --- */
+.card {
+  border-radius: 12px;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* --- Avatars de usuarios --- */
+.avatar {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border: 2px solid var(--white);
+}
+
+/* Variaciones de color para Avatares */
+.bg-avatar-blue {
+  background-color: #e3f2fd;
+  color: #003399;
+}
+.bg-avatar-orange {
+  background-color: #fff3e0;
+  color: #ec7000;
+}
+.bg-avatar-red {
+  background-color: #ffebee;
+  color: #e30613;
+}
+
+.avatar:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* --- FORMULARIOS --- */
+.form-control:focus {
+  border-color: var(--accent-orange);
+  box-shadow: 0 0 0 0.25rem rgba(236, 112, 0, 0.25);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #002673;
+}
+
+.btn-success {
+  background-color: var(--success-green);
+  border: none;
+}
+
+/* --- ANIMACIONES Y EFECTOS  --- */
+.list-group-item {
+  transition: background-color 0.2s ease;
+}
+
+.list-group-item:hover {
+  background-color: #f1f4f8;
+}
+
+/* Estilo para el saldo en el menú */
+#saldoActual {
+  letter-spacing: -1px;
+}
+
+/* Animación de entrada para alertas de error */
+.alert {
+  border-radius: 8px;
+  font-size: 0.85rem;
+  animation: fadeInDown 0.4s ease-out;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- UTILIDADES --- */
+.uppercase {
+  text-transform: uppercase;
+}
